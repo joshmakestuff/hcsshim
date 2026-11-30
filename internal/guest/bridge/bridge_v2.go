@@ -37,11 +37,10 @@ var capabilities = prot.GcsCapabilities{
 	},
 	RuntimeOsType: prot.OsTypeLinux,
 	GuestDefinedCapabilities: prot.GcsGuestCapabilities{
-		NamespaceAddRequestSupported:   true,
-		SignalProcessSupported:         true,
-		ExternalProcessSignalSupported: true,
-		DumpStacksSupported:            true,
-		DeleteContainerStateSupported:  true,
+		NamespaceAddRequestSupported:  true,
+		SignalProcessSupported:        true,
+		DumpStacksSupported:           true,
+		DeleteContainerStateSupported: true,
 	},
 }
 

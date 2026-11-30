@@ -81,7 +81,4 @@ func TestSignalUnknownExternalProcess(t *testing.T) {
 	if hr, _ := gcserr.GetHresult(err); hr != gcserr.HrErrNotFound {
 		t.Fatalf("unknown process: %v", err)
 	}
-	if !capabilities.GuestDefinedCapabilities.ExternalProcessSignalSupported {
-		t.Fatal("missing external signal capability")
-	}
 }
